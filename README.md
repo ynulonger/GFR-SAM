@@ -49,8 +49,8 @@ pip install -e .
 
     Download the [R2C7K](https://pan.baidu.com/s/1LHdqpD3w24fcLb_dbR6DyA) dataset and replace the path of the dataset in the ref-sam3.ipynb.
 4. **Test and Visualisation:**
-
-    Run the ref-sam3.ipynb to perform in-context segmentation and visualise both  intermediate and final output masks.
+    👉 Replace the original sam3/sam3/model/sam3_image_processor.py with [sam3_image_processor.py](https://github.com/ynulonger/GFR-SAM/blob/master/sam3_image_processor.py).
+    👉 Run the ref-sam3.ipynb to perform in-context segmentation and visualise both  intermediate and final output masks.
 
 ## Citation
 
