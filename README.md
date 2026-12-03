@@ -58,11 +58,20 @@ pip install -e .
 If you find this work useful in your research, please cite:
 
 ```bibtex
-@inproceedings{cuttano2026insid3,
-  title     = {GFR-SAM: Training-Free Referring Camouflaged Object Segmentation via Cross-Image Prompting},
-  author    = {Yilong Yang, Jianxin Tian, Shengchuan Zhang, Liujuan Cao},
-  booktitle = {34th ACM International Conference on Multimedia (ACM MM)},
-  year      = {2026}
+@inproceedings{10.1145/3767308.3835780,
+author = {Yang, Yilong and Tian, Jianxin and Zhang, Shengchuan and Cao, Liujuan},
+title = {GFR-SAM: Training-Free Referring Camouflaged Object Segmentation via Cross-Image Prompting},
+year = {2026},
+isbn = {9798400722134},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3767308.3835780},
+doi = {10.1145/3767308.3835780},
+pages = {13357–13365},
+numpages = {9},
+keywords = {ref-cod, training-free, sam, in-context learning},
+location = {Rio de Janeiro, Brazil},
+series = {MM '26}
 }
 ```
 
